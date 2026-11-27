@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Official F7 Prime website — latest script, community support and upcoming features.">
+  <title>F7 Prime — Official Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#"><span class="brand-mark">F7</span><span>F7 <b>PRIME</b></span></a>
+    <div class="lang-wrap">
+      <button class="lang-button" id="langButton" aria-expanded="false" aria-label="Change language">
+        <span id="currentFlag">🇺🇸</span><span id="currentLang">English</span><span class="chevron">⌄</span>
+      </button>
+      <div class="lang-menu hidden" id="langMenu">
+        <button data-lang="en">🇺🇸 <span>English</span></button>
+        <button data-lang="ar">🇸🇦 <span>العربية</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span><span data-i18n="eyebrow">THE OFFICIAL F7 PRIME EXPERIENCE</span></div>
+      <h1>F7 <span>PRIME</span></h1>
+      <p class="tagline" data-i18n="tagline">POWER. SPEED. STABILITY.</p>
+      <p class="intro" data-i18n="intro">A clean, powerful and constantly evolving experience. Get the latest release and stay connected with the community.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#download" data-i18n="getScript">Get Latest Script <span>↗</span></a>
+        <a class="button secondary" href="#support" data-i18n="joinCommunity">Join Community</a>
+      </div>
+    </section>
+
+    <section class="section-grid">
+      <article class="panel release" id="download">
+        <div class="panel-top"><span class="section-kicker" data-i18n="latestRelease">LATEST RELEASE</span><span class="status"><i></i><span data-i18n="available">AVAILABLE</span></span></div>
+        <h2 data-i18n="scriptTitle">F7 Prime Script</h2>
+        <p class="muted"><span data-i18n="version">Current version</span> <strong id="version">v3.1</strong></p>
+        <div class="code-window">
+          <div class="code-head"><span></span><span></span><span></span><small>F7 PRIME</small></div>
+          <pre id="scriptPreview">-- F7 Prime
+-- By Louk - AZIKOBOMA
+
+-- Paste your latest script here.</pre>
+        </div>
+        <button class="button primary copy-button" id="copyButton" data-i18n="copyScript">Copy Latest Script</button>
+        <p class="copy-note" id="copyNote" aria-live="polite"></p>
+      </article>
+
+      <article class="panel support" id="support">
+        <span class="section-kicker" data-i18n="community">COMMUNITY</span>
+        <div class="discord-icon">⌁</div>
+        <h2 data-i18n="needHelp">Need help?</h2>
+        <p class="muted" data-i18n="supportText">Have a question, found an issue, or want the latest news? Join our official Discord support server.</p>
+        <a class="button secondary full" id="discordLink" href="https://discord.gg/YOUR_INVITE" target="_blank" rel="noopener noreferrer"><span data-i18n="discordSupport">Discord Support</span><span>↗</span></a>
+      </article>
+    </section>
+
+    <section class="coming">
+      <div class="coming-heading"><div><span class="section-kicker" data-i18n="roadmap">THE ROADMAP</span><h2 data-i18n="comingTitle">More is coming.</h2></div><span class="soon-pill" data-i18n="stayTuned">STAY TUNED</span></div>
+      <div class="feature-grid">
+        <div class="feature"><span class="feature-icon">✦</span><h3 data-i18n="premium">Premium System</h3><span class="coming-label">COMING SOON</span></div>
+        <div class="feature"><span class="feature-icon">⌘</span><h3 data-i18n="gameHubs">More Game Hubs</h3><span class="coming-label">COMING SOON</span></div>
+        <div class="feature"><span class="feature-icon">◈</span><h3 data-i18n="dashboard">User Dashboard</h3><span class="coming-label">COMING SOON</span></div>
+        <div class="feature"><span class="feature-icon">⚡</span><h3 data-i18n="updates">New Features</h3><span class="coming-label">COMING SOON</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer"><a class="brand small-brand" href="#"><span class="brand-mark">F7</span><span>F7 <b>PRIME</b></span></a><span data-i18n="copyright">© 2026 F7 Prime. All rights reserved.</span><span class="credit">BY LOUK — AZIKOBOMA</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
