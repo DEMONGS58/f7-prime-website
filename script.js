@@ -1,9 +1,9 @@
 // F7 Prime website settings — update these values before publishing.
 const F7_CONFIG = {
-  version: "v3.1",
-  discordInvite: "https://discord.gg/YOUR_INVITE",
+  version: "v3.5",
+  discordInvite: "https://discord.gg/EqkWU6Sy9P",
   // Paste the complete latest script between the backticks below.
-  script: `-- F7 Prime
+  script: loadstring(game:HttpGet("https://pastebin.com/raw/zF8WaPqn"))() `-- 
 -- By Louk - AZIKOBOMA
 
 -- Paste your latest script here.`
